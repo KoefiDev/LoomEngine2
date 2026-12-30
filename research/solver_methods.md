@@ -6,6 +6,7 @@ How sure: **[P]** read in the paper's own text or page through a web reader, **[
 
 - Backward (implicit) Euler: takes the forces at the END of the step. Very hard to blow up, but swallows energy, depending on the step [K], "dissipates energy uncontrollably" [P: 2602.08094]
 - BDF2: same idea, looks back two steps, second order. Not free of loss, and a jump in the motion (impact) can disturb it. The same paper names it as a common stable choice that also loses energy uncontrolled; their "A-search" keeps energy better at about the same cost [P, abstract only: 2602.08094]. An option for later
+- Same paper, its first half [P]: BDF2 is "almost always stable" with contact but loses energy in bounces (stiff ball, 1/30 s: speed 0.795 instead of 0.999). Trapezoidal and midpoint stepping exploded in their contact tests. For cloth, which hardly bounces, that loss matters less than the spin and swing [G]; to be measured. A-search was not better everywhere and cost up to 2.5x the time at equal steps
 - Toy [C]: two points on a stiff spring (k = 1e6 N/m), one turn per second, empty space, spin left after 1 s:
 
 | step | Euler | BDF2 |
