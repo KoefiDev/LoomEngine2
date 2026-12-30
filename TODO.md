@@ -16,8 +16,9 @@ Solver: Tove. Partner: Juno (address V2Scenes).
 
 Juno. Picture: team/Juno.png (from Juno.svg, drawn by headless Chrome).
 
-- **Now:** reading how others test cloth -> research/scenes_tests.md; agreeing with Tove (V2Solver) on where our parts meet
-- **Then:** small renderer (tools/, no solver) + film of a sheet moved by a formula over a ball -> out/; my parts of PLAN.md (tell Tove before writing in it)
+- **Now:** my parts are in PLAN.md, Tove reads it through; then report to Biscuit and stop
+- **Exists:** tools/film.cpp + cross.h (renderer, crossing finder), tools/demo_ball.py, tools/reference.py (exact answers), research/interface.md, research/scenes_tests.md
+- **After the yes:** scene maker and judge for step 1 (flight, spin, fall), then faster filming
 - **Next:** wait for the user's look at the plan
 
 ## Open problems and questions
