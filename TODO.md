@@ -8,8 +8,8 @@ Everybody writes only in their own part.
 
 Solver: Tove. Partner: Juno (address V2Scenes).
 
-- **Now:** reading about methods on the web, notes with sources into `research/solver_methods.md`; agreeing with Juno on `research/interface.md` (scene in, points out). No solver code
-- **Then:** write my parts of `PLAN.md` (method, program, steps), tell Juno before writing into it
+- **Now:** `PLAN.md` drafted, Juno adds scenes, videos, score. Method: Newton, contact cushion with checked paths, BDF2. Notes in `research/solver_methods.md`. No solver code
+- **Then:** read it through together, report to Biscuit, stop
 - **Next:** wait for the user's look at the plan
 
 ## Scenes and videos
