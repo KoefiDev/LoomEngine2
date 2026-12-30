@@ -21,3 +21,8 @@ Not now: sewing, garments, a user interface, the graphics card.
 4. Results are pictures and short videos that somebody without knowledge of simulation understands
 
 There is no time limit. Stable comes before fast, and fast before many features.
+
+## Look up when needed, no need to read it every time
+
+- `PLAN.md`: the method, the steps and when each one counts as reached
+- `research/`: notes with sources
