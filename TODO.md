@@ -6,7 +6,10 @@ Everybody writes only in their own part.
 
 ## Solver
 
-- **Now:** name, picture, then the plan
+Solver: Tove. Partner: Juno (address V2Scenes).
+
+- **Now:** reading about methods on the web, notes with sources into `research/solver_methods.md`; agreeing with Juno on `research/interface.md` (scene in, points out). No solver code
+- **Then:** write my parts of `PLAN.md` (method, program, steps), tell Juno before writing into it
 - **Next:** wait for the user's look at the plan
 
 ## Scenes and videos

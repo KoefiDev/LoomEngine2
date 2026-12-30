@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="33 40 446 446">
+  <rect x="0" y="0" width="512" height="512" fill="#17494d"/>
+  <circle cx="256" cy="250" r="196" fill="#1f6367"/>
+  <ellipse cx="256" cy="428" rx="150" ry="20" fill="#0f3538"/>
+  <!-- a cloth thrown over a ball -->
+  <path d="M256 92 C176 92 138 150 134 224 C131 290 112 340 92 392
+           Q118 424 146 398 Q172 440 206 408 Q232 446 262 410 Q292 444 318 406
+           Q348 436 370 398 Q398 420 420 388 C400 338 381 290 378 224 C374 150 336 92 256 92Z" fill="#f4a63a"/>
+  <!-- folds -->
+  <path d="M146 398 C166 350 168 312 166 282 C186 330 196 370 206 408 Q172 440 146 398Z" fill="#d67f1f"/>
+  <path d="M262 410 C254 372 252 345 254 318 C276 346 300 376 318 406 Q292 444 262 410Z" fill="#d67f1f"/>
+  <path d="M370 398 C348 350 344 312 346 282 C362 326 394 362 420 388 Q398 420 370 398Z" fill="#d67f1f"/>
+  <path d="M176 176 C188 138 214 120 244 116" fill="none" stroke="#ffd38a" stroke-width="16" stroke-linecap="round"/>
+  <!-- face -->
+  <ellipse cx="214" cy="226" rx="19" ry="25" fill="#17343a"/>
+  <ellipse cx="298" cy="226" rx="19" ry="25" fill="#17343a"/>
+  <circle cx="221" cy="216" r="7" fill="#fff"/><circle cx="305" cy="216" r="7" fill="#fff"/>
+  <path d="M234 268 Q256 288 278 268" fill="none" stroke="#17343a" stroke-width="10" stroke-linecap="round"/>
+</svg>
