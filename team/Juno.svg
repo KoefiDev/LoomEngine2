@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<rect width="512" height="512" fill="#17324d"/>
+<circle cx="256" cy="256" r="236" fill="#214a6b"/>
+<!-- cloth over the shoulders -->
+<path d="M20 512 C50 400 130 352 256 352 C382 352 462 400 492 512 Z" fill="#e2533f"/>
+<path d="M120 512 C126 450 142 432 162 404 M200 512 C202 460 210 440 220 420 M392 512 C386 450 370 432 350 404 M312 512 C310 460 302 440 292 420" stroke="#a93526" stroke-width="13" fill="none" stroke-linecap="round"/>
+<!-- owl head -->
+<path d="M96 92 C132 104 158 116 186 118 C230 104 282 104 326 118 C354 116 380 104 416 92 C420 150 424 190 420 236 C414 330 344 386 256 386 C168 386 98 330 92 236 C88 190 92 150 96 92 Z" fill="#f3dfb8"/>
+<path d="M96 92 C132 104 158 116 186 118 C216 130 242 152 256 186 C270 152 296 130 326 118 C354 116 380 104 416 92 C410 134 390 160 356 164 C312 168 276 180 256 214 C236 180 200 168 156 164 C122 160 102 134 96 92 Z" fill="#9a6a3c"/>
+<!-- left eye: an eye -->
+<circle cx="172" cy="238" r="66" fill="#fff"/><circle cx="172" cy="238" r="66" fill="none" stroke="#9a6a3c" stroke-width="10"/>
+<circle cx="180" cy="240" r="36" fill="#1b2430"/><circle cx="194" cy="226" r="12" fill="#fff"/>
+<!-- right eye: a camera lens -->
+<circle cx="340" cy="238" r="74" fill="#1b2430"/><circle cx="340" cy="238" r="56" fill="#3f8fc4"/>
+<circle cx="340" cy="238" r="34" fill="#17324d"/><path d="M302 214 A46 46 0 0 1 334 192" stroke="#d8f0ff" stroke-width="12" fill="none" stroke-linecap="round"/>
+<circle cx="340" cy="238" r="12" fill="#e2533f"/>
+<path d="M234 268 L278 268 L256 322 Z" fill="#f0a02c"/>
+</svg>

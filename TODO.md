@@ -11,7 +11,10 @@ Everybody writes only in their own part.
 
 ## Scenes and videos
 
-- **Now:** name, picture, then the plan
+Juno. Picture: team/Juno.png (from Juno.svg, drawn by headless Chrome).
+
+- **Now:** reading how others test cloth -> research/scenes_tests.md; agreeing with Tove (V2Solver) on where our parts meet
+- **Then:** small renderer (tools/, no solver) + film of a sheet moved by a formula over a ball -> out/; my parts of PLAN.md (tell Tove before writing in it)
 - **Next:** wait for the user's look at the plan
 
 ## Open problems and questions
